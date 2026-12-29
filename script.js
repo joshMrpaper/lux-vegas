@@ -50,8 +50,8 @@ function updateReturn(){const stake=Math.max(0,Number(document.getElementById("s
 document.querySelectorAll(".sport-tab").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".sport-tab").forEach(x=>x.classList.remove("selected"));b.classList.add("selected");currentSport=b.dataset.sport;activeFilter="all";document.querySelectorAll(".filter").forEach(x=>x.classList.toggle("active",x.dataset.filter==="all"));renderMatches()}));
 document.querySelectorAll(".filter").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll(".filter").forEach(x=>x.classList.remove("active"));b.classList.add("active");activeFilter=b.dataset.filter||"all";renderMatches()}));
 document.getElementById("stake").addEventListener("input",updateReturn);
-document.getElementById("demoBet").addEventListener("click",()=>notify("Demo only: no wager was placed and no money was taken."));
-document.getElementById("loginBtn").addEventListener("click",()=>notify("Account login will be added with a secure backend."));
+document.getElementById("loginBtn").addEventListener("click",()=>window.location.href="login.html");
+document.getElementById("joinBtn").addEventListener("click",()=>window.location.href="signup.html");
 document.getElementById("joinBtn").addEventListener("click",()=>notify("Registration will be added with a secure backend."));
 document.getElementById("year").textContent=new Date().getFullYear();
 renderMatches();renderSlip();
