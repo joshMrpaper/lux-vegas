@@ -1,30 +1,16 @@
-# LUX VEGAS — GitHub Pages starter
+# LUX VEGAS registration and login demo
 
-A responsive black-and-gold static website concept for Lux Vegas.
+## Upload
+1. Extract this ZIP.
+2. In your GitHub repository `joshmrpaper/lux-vegas`, choose **Add file → Upload files**.
+3. Upload `signup.html`, `login.html`, `auth.css`, and `auth.js` into the repository's top level (same level as `index.html`).
+4. Commit the changes.
 
-## What's included
-- Responsive homepage and sports navigation
-- Sample football, basketball and tennis fixture cards
-- Interactive **demo-only** betting slip and return calculator
-- Original text-based LV crown emblem
-- Responsible-play and prototype disclaimers
+After GitHub Pages updates, the pages will be:
+- https://joshmrpaper.github.io/lux-vegas/signup.html
+- https://joshmrpaper.github.io/lux-vegas/login.html
 
-## Important limitations
-This is a static front-end demo. It does not provide real odds, user accounts, authentication, wallets, deposits, withdrawals, bet placement, bet settlement, or admin services. Do not collect personal or payment data in this demo. Do not enable real-money gambling unless the required Ugandan licences, approvals, age/identity checks, responsible-gambling safeguards and payment-provider permissions are in place.
+Your existing `index.html` is not replaced. To add links from the homepage, add links to `signup.html` and `login.html` in its navigation.
 
-GitHub Pages is static hosting. Keep secrets, API keys, customer records and payment credentials out of this repository.
-
-## Publish on GitHub Pages (free)
-1. Create or sign in to a GitHub account at https://github.com/.
-2. Create a **public** repository named `lux-vegas`.
-3. Upload `index.html`, `styles.css`, `script.js`, and `README.md` to the repository's root.
-4. Open **Settings → Pages**.
-5. Under **Build and deployment**, choose **Deploy from a branch**.
-6. Choose branch `main` and folder `/ (root)`, then save.
-7. Wait for the deployment to finish. Your project site will be at:
-   `https://YOUR-USERNAME.github.io/lux-vegas/`
-
-GitHub Pages may take several minutes to publish after the first setup.
-
-## Customize
-Edit the sample fixtures in `script.js`. All displayed teams and odds are placeholders and must not be represented as live betting information.
+## Important
+These are visual/demo forms only. They do not create accounts, store passwords, verify identities, or authenticate users. Do not collect real customer credentials with this static demo. A secure backend/authentication provider and appropriate Uganda regulatory/payment approvals are required before real-money betting or customer accounts are launched.

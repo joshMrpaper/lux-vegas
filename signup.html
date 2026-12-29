@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Create account | LUX VEGAS</title><link rel="stylesheet" href="auth.css">
+</head>
+<body>
+  <main class="panel">
+    <a class="brand" href="index.html"><span class="crown">♛</span><strong>LV</strong><small>LUX VEGAS</small></a>
+    <p class="eyebrow">WELCOME TO LUX VEGAS</p><h1>Create your account</h1>
+    <p class="muted">This is a front-end demo form. It does not create or store an account.</p>
+    <form id="signupForm">
+      <label>Full name<input name="name" autocomplete="name" required placeholder="Your full name"></label>
+      <label>Email address<input name="email" type="email" autocomplete="email" required placeholder="you@example.com"></label>
+      <label>Phone number<input name="phone" type="tel" autocomplete="tel" required placeholder="+256 7XX XXX XXX"></label>
+      <label>Password<input name="password" type="password" minlength="8" autocomplete="new-password" required placeholder="At least 8 characters"></label>
+      <label class="check"><input type="checkbox" required> I confirm I am 18 or older and agree to the site terms.</label>
+      <button type="submit">Create account</button>
+      <p id="notice" class="notice" aria-live="polite"></p>
+    </form>
+    <p class="muted">Already registered? <a href="login.html">Log in</a></p>
+    <a class="back" href="index.html">← Back to homepage</a>
+  </main><script src="auth.js"></script>
+</body></html>

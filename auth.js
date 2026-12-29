@@ -1,0 +1,1 @@
+document.querySelectorAll('form').forEach(form=>form.addEventListener('submit',event=>{event.preventDefault();const notice=document.getElementById('notice');notice.textContent='Demo only: connect a secure authentication service before accepting real accounts or passwords.';form.reset()}));
