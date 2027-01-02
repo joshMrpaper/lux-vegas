@@ -43,7 +43,7 @@ async function loginUser(email, password) {
   }
 
   alert("Welcome to LUX VEGAS!");
-  window.location.href = "index.html";
+  window.location.href = "dashboard.html";
 }
 
 // CUSTOMER LOGOUT
