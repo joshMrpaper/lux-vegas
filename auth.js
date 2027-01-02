@@ -57,3 +57,26 @@ async function logoutUser() {
 
   window.location.href = "login.html";
 }
+
+function connectSignupForm() {
+  const form = document.getElementById("signupForm");
+
+  if (!form) return;
+
+  form.addEventListener("submit", async function(event) {
+    event.preventDefault();
+
+    const name = form.elements["name"].value.trim();
+    const email = form.elements["email"].value.trim();
+    const phone = form.elements["phone"].value.trim();
+    const password = form.elements["password"].value;
+
+    await registerUser(name, email, phone, password);
+  });
+}
+
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", connectSignupForm);
+} else {
+  connectSignupForm();
+}
