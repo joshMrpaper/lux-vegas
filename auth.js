@@ -80,3 +80,24 @@ if (document.readyState === "loading") {
 } else {
   connectSignupForm();
 }
+
+function connectLoginForm() {
+  const form = document.getElementById("loginForm");
+
+  if (!form) return;
+
+  form.addEventListener("submit", async function(event) {
+    event.preventDefault();
+
+    const email = form.elements["email"].value.trim();
+    const password = form.elements["password"].value;
+
+    await loginUser(email, password);
+  });
+}
+
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", connectLoginForm);
+} else {
+  connectLoginForm();
+}
