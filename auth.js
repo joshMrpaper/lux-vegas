@@ -27,7 +27,7 @@ async function registerUser(fullName, email, phone, password) {
   }
 
   alert("Registration successful! Please check your email to verify your account.");
-  window.location.href = "login.html";
+  window.location.href = "dashboard.html";
 }
 
 // CUSTOMER LOGIN
