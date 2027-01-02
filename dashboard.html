@@ -135,7 +135,60 @@ document.getElementById('slipContent').innerHTML=
 }
 
 document.getElementById('logoutButton').onclick=logoutUser;
-checkCustomer();
+
+async function loadLiveMatches() {
+  const container = document.getElementById("liveMatches");
+
+  try {
+    const { data, error } = await supabaseClient.functions.invoke(
+      "live-football"
+    );
+
+    if (error) throw error;
+
+    const matches = data.response || [];
+
+    if (matches.length === 0) {
+      container.textContent = "No live football matches right now.";
+      return;
+    }
+
+    container.innerHTML = "";
+
+    matches.forEach(match => {
+      const card = document.createElement("div");
+      card.className = "match";
+
+      const league = document.createElement("div");
+      league.className = "league";
+      league.textContent = match.league.name;
+
+      const teams = document.createElement("div");
+      teams.className = "teams";
+      teams.textContent =
+        match.teams.home.name + " vs " + match.teams.away.name;
+
+      const score = document.createElement("h2");
+      score.textContent =
+        match.goals.home + " - " + match.goals.away;
+
+      const status = document.createElement("p");
+      status.textContent =
+        "LIVE · " + match.fixture.status.elapsed + " minutes";
+
+      card.append(league, teams, score, status);
+      container.appendChild(card);
+    });
+
+  } catch (error) {
+    container.textContent = "Unable to load live matches. Please try again later.";
+  }
+}
+
+loadLiveMatches();
+setInterval(loadLiveMatches, 1200000);
+
+  checkCustomer();
 </script>
 
 </body>
