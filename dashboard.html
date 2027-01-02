@@ -126,7 +126,8 @@ user.user_metadata?.full_name || "Customer";
 document.getElementById("customerEmail").textContent =
 user.email || "";
 }
-
+loadLiveMatches();
+setInterval(loadLiveMatches, 1200000);
 function selectOdd(button,name,odd){
 document.querySelectorAll('.odds button').forEach(b=>b.classList.remove('selected'));
 button.classList.add('selected');
@@ -184,9 +185,6 @@ async function loadLiveMatches() {
     container.textContent = "Unable to load live matches. Please try again later.";
   }
 }
-
-loadLiveMatches();
-setInterval(loadLiveMatches, 1200000);
 
   checkCustomer();
 </script>
