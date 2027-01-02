@@ -17,7 +17,7 @@ async function registerUser(fullName, email, phone, password) {
         full_name: fullName,
         phone: phone
       },
-      emailRedirectTo: window.location.origin + "/login.html"
+      emailRedirectTo: window.location.origin + "/lux-vegas/login.html"
     }
   });
 
