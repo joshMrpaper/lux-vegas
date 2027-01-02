@@ -109,10 +109,19 @@ alt="LUX VEGAS points banner">
 <script>
 async function checkCustomer(){
 const {data,error}=await supabaseClient.auth.getSession();
+
 if(error || !data.session){
 window.location.href="login.html";
 return;
 }
+
+const user=data.session.user;
+
+document.getElementById("customerName").textContent =
+user.user_metadata?.full_name || "Customer";
+
+document.getElementById("customerEmail").textContent =
+user.email || "";
 }
 
 function selectOdd(button,name,odd){
